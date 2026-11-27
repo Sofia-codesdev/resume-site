@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}{{ bio.title or "Моё резюме" }}{% endblock %}
+
+{% block content %}
+{% set parts = (bio.title or "").split(" — ", 1) %}
+{% set name = parts[0] or "Моё резюме" %}
+<main class="page">
+
+    <section class="hero" aria-labelledby="hero-name">
+        <div class="hero__photo">
+            {% if bio.image %}
+                <img src="{{ bio.image }}" alt="Фото: {{ name }}">
+            {% else %}
+                <span aria-hidden="true">{{ name[:1] }}</span>
+            {% endif %}
+        </div>
+        <div>
+            <h1 id="hero-name">{{ name }}</h1>
+            {% if parts|length > 1 %}<p class="hero__role">{{ parts[1] }}</p>{% endif %}
+            {% if bio.content %}<p class="hero__about">{{ bio.content }}</p>{% endif %}
+        </div>
+    </section>
+
+    <section class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Проекты</h2>
+        <p class="section__hint">Над чем я работал и что получилось.</p>
+        {% if projects %}
+            <div class="polaroids">
+                {% for p in projects %}
+                    <figure class="polaroid">
+                        <div class="polaroid__pic">
+                            {% if p.image %}
+                                <img src="{{ p.image }}" alt="Изображение проекта «{{ p.title }}»" loading="lazy">
+                            {% else %}
+                                <span aria-hidden="true">{{ p.title[:1] }}</span>
+                            {% endif %}
+                        </div>
+                        <h3>{{ p.title }}</h3>
+                        <p>{{ p.content }}</p>
+                    </figure>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p class="empty">Проектов пока нет.{% if user.role == "admin" %} <a href="/edit">Добавьте первый.</a>{% endif %}</p>
+        {% endif %}
+    </section>
+
+    <section class="section" aria-labelledby="notes-title">
+        <h2 id="notes-title">Записки</h2>
+        {% if user.role == "admin" %}
+            <p class="section__hint">Приколите заметку на доску. Остальные гости могут только читать.</p>
+            <form class="note-form" action="/comment" method="post">
+                <label for="note-text">Новая записка</label>
+                <textarea id="note-text" name="content" required maxlength="300" placeholder="Что хотите написать?"></textarea>
+                <button class="btn" type="submit">Приколоть записку</button>
+            </form>
+        {% else %}
+            <p class="section__hint">Записки оставляет только автор резюме. Вам доступно чтение.</p>
+        {% endif %}
+
+        {% if comments %}
+            <div class="notes">
+                {% for c in comments|reverse %}
+                    <article class="note">
+                        <p>{{ c.content }}</p>
+                        <footer>{{ c.author }}, {{ c.created_at }}</footer>
+                    </article>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p class="empty" style="margin-top: 24px;">Доска пока пустая.</p>
+        {% endif %}
+    </section>
+
+</main>
+{% endblock %}

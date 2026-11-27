@@ -1,0 +1,88 @@
+[2026-11-27 23:22:06] User: Anonymous | Path: / | Action: Visited page (GET)
+[2026-11-27 23:22:06] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-27 23:22:41] User: Anonymous | Path: /login | Action: Visited page (POST)
+[2026-11-27 23:22:41] User: admin | Path: /login | Action: Successfully logged in
+[2026-11-27 23:22:41] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-27 23:26:04] User: admin | Path: /edit | Action: Visited page (GET)
+[2026-11-27 23:30:09] User: admin | Path: /edit/delete/fbcc9968-28e7-4c6f-af80-fee507f9f02c | Action: Visited page (POST)
+[2026-11-27 23:30:09] User: admin | Path: /edit/delete/fbcc9968-28e7-4c6f-af80-fee507f9f02c | Action: Deleted item ID: fbcc9968-28e7-4c6f-af80-fee507f9f02c
+[2026-11-27 23:30:09] User: admin | Path: /edit | Action: Visited page (GET)
+[2026-11-27 23:30:26] User: admin | Path: /edit/project | Action: Visited page (POST)
+[2026-11-27 23:30:26] User: admin | Path: /edit/project | Action: Added project: Кошелек честности
+[2026-11-27 23:30:26] User: admin | Path: /edit | Action: Visited page (GET)
+[2026-11-27 23:30:46] User: admin | Path: /edit/bio | Action: Visited page (POST)
+[2026-11-27 23:30:46] User: admin | Path: /edit/bio | Action: Updated resume bio
+[2026-11-27 23:30:46] User: admin | Path: /edit | Action: Visited page (GET)
+[2026-11-27 23:31:01] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-27 23:33:10] User: admin | Path: /edit | Action: Visited page (GET)
+[2026-11-27 23:35:02] User: admin | Path: /edit | Action: Visited page (GET)
+[2026-11-27 23:35:23] User: admin | Path: /edit | Action: Visited page (GET)
+[2026-11-27 23:35:55] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-27 23:36:07] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-27 23:36:14] User: admin | Path: /logout | Action: Visited page (GET)
+[2026-11-27 23:36:14] User: admin | Path: /logout | Action: Logged out
+[2026-11-27 23:36:14] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-27 23:36:32] User: Anonymous | Path: /login | Action: Visited page (POST)
+[2026-11-27 23:36:32] User: admin | Path: /login | Action: Successfully logged in
+[2026-11-27 23:36:32] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-27 23:56:20] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-27 23:56:20] User: admin | Path: / | Action: Session expired (5 min timeout)
+[2026-11-27 23:56:20] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-27 23:59:59] User: Anonymous | Path: /login | Action: Visited page (POST)
+[2026-11-27 23:59:59] User: admin | Path: /login | Action: Successfully logged in
+[2026-11-27 23:59:59] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-28 00:02:51] User: admin | Path: /logout | Action: Visited page (GET)
+[2026-11-28 00:02:51] User: admin | Path: /logout | Action: Logged out
+[2026-11-28 00:02:51] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-28 00:04:22] User: Anonymous | Path: /login | Action: Visited page (POST)
+[2026-11-28 00:04:22] User: admin | Path: /login | Action: Successfully logged in
+[2026-11-28 00:04:22] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-28 00:04:37] User: admin | Path: /logout | Action: Visited page (GET)
+[2026-11-28 00:04:37] User: admin | Path: /logout | Action: Logged out
+[2026-11-28 00:04:37] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-28 00:05:23] User: Anonymous | Path: /login | Action: Visited page (POST)
+[2026-11-28 00:05:23] User: admin | Path: /login | Action: Successfully logged in
+[2026-11-28 00:05:23] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-28 00:06:01] User: admin | Path: /profile | Action: Visited page (GET)
+[2026-11-28 00:06:08] User: admin | Path: / | Action: Visited page (GET)
+[2026-11-28 00:06:11] User: admin | Path: /edit | Action: Visited page (GET)
+[2026-11-28 00:06:31] User: admin | Path: /logout | Action: Visited page (GET)
+[2026-11-28 00:06:31] User: admin | Path: /logout | Action: Logged out
+[2026-11-28 00:06:31] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-28 00:14:26] User: Anonymous | Path: /qwerty | Action: Visited page (GET)
+[2026-11-28 00:24:07] User: Anonymous | Path: / | Action: Visited page (GET)
+[2026-11-28 00:24:07] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-28 00:24:43] User: Anonymous | Path: /register. | Action: Visited page (GET)
+[2026-11-28 00:25:04] User: Anonymous | Path: / | Action: Visited page (GET)
+[2026-11-28 00:25:04] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-28 00:25:06] User: Anonymous | Path: /register | Action: Visited page (GET)
+[2026-11-28 00:25:56] User: Anonymous | Path: /register | Action: Visited page (POST)
+[2026-11-28 00:25:56] User: reader | Path: /register | Action: Registered new account (role: reader)
+[2026-11-28 00:25:56] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-28 00:27:07] User: Anonymous | Path: /login | Action: Visited page (POST)
+[2026-11-28 00:27:07] User: reader | Path: /login | Action: Successfully logged in
+[2026-11-28 00:27:07] User: reader | Path: / | Action: Visited page (GET)
+[2026-11-28 00:27:36] User: reader | Path: /edit. | Action: Visited page (GET)
+[2026-11-28 00:27:57] User: reader | Path: /profile | Action: Visited page (GET)
+[2026-11-28 00:35:03] User: Anonymous | Path: /register | Action: Visited page (GET)
+[2026-11-28 00:35:08] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-28 00:35:40] User: Anonymous | Path: /login | Action: Visited page (POST)
+[2026-11-28 00:35:40] User: reader | Path: /login | Action: Successfully logged in
+[2026-11-28 00:35:40] User: reader | Path: / | Action: Visited page (GET)
+[2026-11-28 00:36:08] User: reader | Path: /edit. | Action: Visited page (GET)
+[2026-11-28 00:37:52] User: reader | Path: /login | Action: Visited page (POST)
+[2026-11-28 00:37:52] User: reader | Path: /login | Action: Successfully logged in
+[2026-11-28 00:37:52] User: reader | Path: / | Action: Visited page (GET)
+[2026-11-28 00:38:05] User: reader | Path: /edit | Action: Visited page (GET)
+[2026-11-28 00:38:05] User: reader | Path: /edit | Action: Unauthorized access attempt to /edit
+[2026-11-28 00:38:05] User: reader | Path: /edit | Action: Visited page (GET)
+[2026-11-28 00:38:05] User: reader | Path: /edit | Action: Unauthorized access attempt to /edit
+[2026-11-28 00:41:55] User: Anonymous | Path: /edit | Action: Visited page (GET)
+[2026-11-28 00:41:55] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-28 00:41:59] User: Anonymous | Path: /edit | Action: Visited page (GET)
+[2026-11-28 00:41:59] User: Anonymous | Path: /login | Action: Visited page (GET)
+[2026-11-28 00:42:27] User: Anonymous | Path: /login | Action: Visited page (POST)
+[2026-11-28 00:42:27] User: reader | Path: /login | Action: Successfully logged in
+[2026-11-28 00:42:27] User: reader | Path: / | Action: Visited page (GET)
+[2026-11-28 00:42:52] User: reader | Path: /edit | Action: Visited page (GET)
+[2026-11-28 00:42:52] User: reader | Path: /edit | Action: Unauthorized access attempt to /edit

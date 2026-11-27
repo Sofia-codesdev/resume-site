@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block title %}Редактирование резюме{% endblock %}
+
+{% block content %}
+<main class="page page--narrow">
+
+    <section class="panel" aria-labelledby="bio-title">
+        <h2 id="bio-title">О себе</h2>
+        <p class="panel__hint">Имя и должность удобно писать через « — », тогда на главной они разделятся на две строки.</p>
+        <form action="/edit/bio" method="post" enctype="multipart/form-data">
+            <label for="bio-heading">Имя и должность</label>
+            <input type="text" id="bio-heading" name="title" value="{{ bio.title }}" required placeholder="Иван Иванов — Python-разработчик">
+
+            <label for="bio-content">Описание</label>
+            <textarea id="bio-content" name="content" rows="5" required placeholder="Пара тёплых слов о себе">{{ bio.content }}</textarea>
+
+            {% if bio.image %}
+                <div class="current-photo"><img src="{{ bio.image }}" alt="Текущее фото"><span>Сейчас на главной это фото.</span></div>
+            {% endif %}
+            <label for="bio-image">Новое фото (оставьте пустым, чтобы не менять)</label>
+            <input type="file" id="bio-image" name="image" accept="image/png,image/jpeg,image/gif,image/webp">
+
+            <button class="btn" type="submit">Сохранить</button>
+        </form>
+    </section>
+
+    <section class="panel" aria-labelledby="project-title">
+        <h2 id="project-title">Новый проект</h2>
+        <p class="panel__hint">Он появится на главной как фотокарточка.</p>
+        <form action="/edit/project" method="post" enctype="multipart/form-data">
+            <label for="project-heading">Название</label>
+            <input type="text" id="project-heading" name="title" required placeholder="Название проекта">
+
+            <label for="project-content">Описание</label>
+            <textarea id="project-content" name="content" rows="4" required placeholder="Что сделано и какие технологии использованы"></textarea>
+
+            <label for="project-image">Картинка или скриншот</label>
+            <input type="file" id="project-image" name="image" accept="image/png,image/jpeg,image/gif,image/webp">
+
+            <button class="btn" type="submit">Добавить проект</button>
+        </form>
+    </section>
+
+    <section class="panel" aria-labelledby="manage-title">
+        <h2 id="manage-title">Проекты и записки</h2>
+        <p class="panel__hint">Удаление нельзя отменить.</p>
+
+        <h3 class="subhead">Проекты</h3>
+        {% for p in projects %}
+            <div class="row">
+                <div class="row__main">
+                    {% if p.image %}<img class="thumb" src="{{ p.image }}" alt="">{% endif %}
+                    <span><b>{{ p.title }}</b></span>
+                </div>
+                <form action="/edit/delete/{{ p.id }}" method="post" onsubmit="return confirm('Удалить этот проект?');">
+                    <button type="submit" class="btn btn--danger">Удалить</button>
+                </form>
+            </div>
+        {% else %}
+            <p class="empty">Проектов нет.</p>
+        {% endfor %}
+
+        <h3 class="subhead">Записки</h3>
+        {% for c in comments %}
+            <div class="row">
+                <div class="row__main"><span><b>{{ c.author }}:</b> {{ c.content }}</span></div>
+                <form action="/edit/delete/{{ c.id }}" method="post" onsubmit="return confirm('Удалить записку?');">
+                    <button type="submit" class="btn btn--danger">Удалить</button>
+                </form>
+            </div>
+        {% else %}
+            <p class="empty">Записок нет.</p>
+        {% endfor %}
+    </section>
+
+</main>
+{% endblock %}

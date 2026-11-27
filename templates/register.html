@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Регистрация{% endblock %}
+{% block body_class %}auth-page{% endblock %}
+{% block nav %}{% endblock %}
+
+{% block content %}
+<main class="auth panel">
+    <h1>Регистрация</h1>
+    <p class="auth__lead">Присоединяйтесь, чтобы читать резюме.</p>
+
+    {% if error %}<div class="alert" role="alert">{{ error }}</div>{% endif %}
+
+    <form action="/register" method="post" enctype="multipart/form-data">
+        <label for="username">Логин</label>
+        <input type="text" id="username" name="username" required autocomplete="username" placeholder="Придумайте логин">
+
+        <label for="password">Пароль: до 8 строчных латинских букв и цифр</label>
+        <input type="text" id="password" name="password" pattern="[a-z0-9]{1,8}" maxlength="8" required autocomplete="off"
+               title="От 1 до 8 символов: строчные латинские буквы и цифры" placeholder="Например: cat1">
+        <p class="tip" style="margin: -6px 0 14px;">Чем короче пароль, тем быстрее вы поймаете его в игре при входе.</p>
+
+        <label for="avatar">Аватар (необязательно)</label>
+        <input type="file" id="avatar" name="avatar" accept="image/png,image/jpeg,image/gif,image/webp">
+
+        <button class="btn btn--block" type="submit">Создать аккаунт</button>
+    </form>
+    <a href="/login" class="auth__link">Уже есть аккаунт? Войти</a>
+</main>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}403: доступ закрыт{% endblock %}
+{% block body_class %}center-page{% endblock %}
+{% block nav %}{% endblock %}
+
+{% block content %}
+<main class="lost">
+    <p class="lost__code">403</p>
+    <p>{{ message or "Эта дверь закрыта. Сюда пускают только автора резюме." }}</p>
+    <a class="btn" href="/">Вернуться на главную</a>
+</main>
+{% endblock %}
